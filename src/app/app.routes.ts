@@ -6,19 +6,23 @@ export const routes: Routes = [
     {
         path: '',
         pathMatch: 'full',
-        redirectTo: '/users'
+        redirectTo: '/users/page/0'
     },
     {
         path: 'users',
-        component: UserComponent
+        component: UserComponent,
     },
     {
-        path: 'users/create',
+        path: 'users/page/:page',
+        component: UserComponent,
+    },
+    {
+        path: 'users/create', 
         component: UserFormComponent,
     },
     {
         path: 'users/edit/:id',
-        component: UserFormComponent,
+        component: UserFormComponent
     }
 
 ];
